@@ -205,9 +205,3 @@ Editar Perfil
 </div>
 
 </div>
-
-<?php
-
-echo $_SESSION['user_foto'];
-
-?>
